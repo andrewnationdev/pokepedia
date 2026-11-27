@@ -1,4 +1,6 @@
 import { useState } from "react";
+import Section from "./components/Section";
+import Info from "./components/Info";
 
 export default function PokemonSearch() {
   const [query, setQuery] = useState("");
