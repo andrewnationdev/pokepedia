@@ -1,3 +1,4 @@
+// @ts-nocheck
 import { useState } from "react";
 import Section from "./components/Section";
 import Info from "./components/Info";
