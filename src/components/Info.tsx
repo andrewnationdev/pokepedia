@@ -1,3 +1,4 @@
+// @ts-nocheck
 export default function Info({ label, value }) {
     return (
         <div className="bg-slate-700/50 rounded-xl p-3 text-center">

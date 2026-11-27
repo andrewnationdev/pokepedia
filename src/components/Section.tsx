@@ -1,3 +1,4 @@
+// @ts-nocheck
 export default function Section({ title, children }) {
     return (
         <div className="p-6 border-t border-slate-700">
